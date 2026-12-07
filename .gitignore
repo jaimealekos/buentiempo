@@ -3,3 +3,11 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+BITACORA.md
+DIARIO.md
+TODO.md
+TODO-HECHO.md
+CLAUDE.md
+docs/tareas.md
+docs/decisiones.md
+.claude/
