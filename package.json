@@ -7,5 +7,5 @@
   "files": ["buentiempo.js", "src/", "fonts/"],
   "scripts": { "test": "node --test \"test/*.test.js\"" },
   "license": "MIT",
-  "author": "los autores de buentiempo"
+  "author": "Jaime Alekos"
 }
